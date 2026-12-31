@@ -1,15 +1,15 @@
 {
   "schemaVersion": 2,
-  "version": "6.0.3",
+  "version": "6.0.4",
   "sourceManifest": "build-config/desktop-targets.json",
   "activeReleaseTargetIds": [
     "standard-x64",
     "standard-ia32"
   ],
   "currentRelease": {
-    "releaseTag": "v6.0.3",
-    "desktopCommit": "06715dc474ff05896a81010c72369302c95885af",
-    "sourceTag": "v6.0.3",
+    "releaseTag": "v6.0.4",
+    "desktopCommit": "fef7e383997a8f2b3748147a769b711fdccffb00",
+    "sourceTag": "v6.0.4",
     "verification": {
       "scope": "packaged-smoke",
       "hostRuntimeTested": true
@@ -20,24 +20,24 @@
         "assets": [
           {
             "name": "desktop-latest-x64.yml",
-            "githubAssetId": 960839121,
+            "githubAssetId": 978367826,
             "size": 374,
-            "sha256": "b4c134591ae8d577c37dabe40129ef42c69aa89633dee4a839f8229e2f7b832f",
-            "sha512": "2e760c1b29dcb8c8f61068c869f05bfa332e84de7ead1eacbdb4cad3454c7f2f8110811455e6eaf8215fdeddbe6ddc915bd6f1110a0c5dba20d4fd455fdf6307"
+            "sha256": "371f6c281b600ce1e24b1a040be5e09fbe2c738ac2d14efcbd09947977505093",
+            "sha512": "db0f35fe186e557a5b4efa86ace8d2bafc740274daea3b6c3f91fc51e3ff9bb50d01e87ecb591c992d3f53cbd4ccca759999d31f63a04e0dd4872d75b1656b64"
           },
           {
-            "name": "simon-music-desktop-v6.0.3-x64-Setup.exe",
-            "githubAssetId": 960839120,
-            "size": 98867797,
-            "sha256": "538e00fc9a36bc1ee04ffcc4d5a94ea4379194b619ed2dee1e03ed922d43c58f",
-            "sha512": "67a148a09947c90336bdcf0a648be8cd20c4a5266eae119dd47b5900faf987f5f4d705ae711573c541f629ee74a3b32b22c40ebedd8c927d67fda7890c22f86a"
+            "name": "simon-music-desktop-v6.0.4-x64-Setup.exe",
+            "githubAssetId": 978367793,
+            "size": 99896973,
+            "sha256": "eb0c9a5ef7ca829b26d728170aa7f3140a6fcc22956e887c92cacec7d8dd1b1b",
+            "sha512": "a71569e72cb916fa5e6b9d612904258a5b4a8b44c5c0a05b7f4bc2a37b36c84d5fafa5a08bf09bdde671091bd9fbbc332d0ba818826e01bdda7416aaa83b7051"
           },
           {
-            "name": "simon-music-desktop-v6.0.3-x64-Setup.exe.blockmap",
-            "githubAssetId": 960841213,
-            "size": 104472,
-            "sha256": "0931618f93f4c2047d1c4fa48cac2e4de39837457360b85b3590bbe6321ca2e4",
-            "sha512": "365c287bd7e46e6e9c393157c40f83e8cc164c96efa729e9049b359ea2912f5f3a7428d1da661ebf2c6e540704687dd78b649e33059d172f719c44bae4fe23dc"
+            "name": "simon-music-desktop-v6.0.4-x64-Setup.exe.blockmap",
+            "githubAssetId": 978369589,
+            "size": 104939,
+            "sha256": "05f27c97b1b8a88a23c6c80276cb8df90c76b38e8feb6aeaef64c2b3873e31ea",
+            "sha512": "0a65806d1b7a01cc9b0939c3c44853d1091ddf07f1b6e383a54940ddb08c82deeb8681a55450a2cb109337f39e823dc392cea321b903490c7fc68faeb2c32865"
           }
         ]
       },
@@ -46,24 +46,24 @@
         "assets": [
           {
             "name": "desktop-latest-ia32.yml",
-            "githubAssetId": 960839118,
+            "githubAssetId": 978367824,
             "size": 376,
-            "sha256": "46bc2f849d9f1ff09b772e6068347f3b4dd8b37d611a95a8c2646f9d8839de99",
-            "sha512": "ba777746607ea422271589711a1dc22527f354a423ecb69360532437278495ce28fc297725c674ce8d43c86d2d54fd3657edcb022446f371b267e49e03e4ab77"
+            "sha256": "4b429c87a7c6d04c3db3f1170c1ecf6533358bb23660bb268bbd99f3a94310eb",
+            "sha512": "8361de837ec931dbd7b644493a5e16ce07dcda4230bce1d2402ed50ebbef8d6cb654271a6e6ccadb4f541dce20ade418a65032eb2a8dd348a0327ea8c7735ed5"
           },
           {
-            "name": "simon-music-desktop-v6.0.3-ia32-Setup.exe",
-            "githubAssetId": 960839112,
-            "size": 92564412,
-            "sha256": "0d2b9f39cc21aba6fe0166c513d58e70caa201cbedc16af39919efb2f3e90284",
-            "sha512": "dbc482932b2a10e6272ef2da98e581420276cac821cc90c70f1bff1b52eb482a9eaba08470b6be5c994093a438beca370c12cc522c4e63c4419c0b728a3e4f80"
+            "name": "simon-music-desktop-v6.0.4-ia32-Setup.exe",
+            "githubAssetId": 978367791,
+            "size": 93643539,
+            "sha256": "03a73a7a8c7e29e8a2bb73c192c936e24e5e31834adea4f479514b959e4cb923",
+            "sha512": "afe2c65f4766ff420ab648f72227091532212e22de1c920927bb8625ddf8bab097e1c7fab22efdd479a12f41763fe02b922d11b4fdb1b20f38bd92fd8467ecb2"
           },
           {
-            "name": "simon-music-desktop-v6.0.3-ia32-Setup.exe.blockmap",
-            "githubAssetId": 960839083,
-            "size": 97677,
-            "sha256": "0247c99672b599c1866d15709d855eb7b741a4159c05e9cc7ee7a2287860f112",
-            "sha512": "1f042e1109ed219e53fc712fa46070caed3411a71f95c20b18c135c51edc994c657f1ff2410871f8f15b1c1c23203b15bf03bda955621475c4551eafdae17c84"
+            "name": "simon-music-desktop-v6.0.4-ia32-Setup.exe.blockmap",
+            "githubAssetId": 978367819,
+            "size": 98921,
+            "sha256": "457cc29a084a2059aabb9a7e0ef02e472792006a7bf5c4b46f5bcbb9add94dcb",
+            "sha512": "04f6f52b7ef69949b83c06df93a59e761231e4eb9bc5dfd974c237eb6567144fb87d5740fb16e10e7b5fbde6d208758ee6e70f10fee82508de14083daba539f3"
           }
         ]
       }
@@ -239,7 +239,7 @@
       "electronVersion": "37.6.1",
       "nodeAbi": 136,
       "channelFile": "desktop-latest-x64.yml",
-      "installer": "simon-music-desktop-v6.0.3-x64-Setup.exe"
+      "installer": "simon-music-desktop-v6.0.4-x64-Setup.exe"
     },
     {
       "id": "standard-ia32",
@@ -248,7 +248,7 @@
       "electronVersion": "37.6.1",
       "nodeAbi": 136,
       "channelFile": "desktop-latest-ia32.yml",
-      "installer": "simon-music-desktop-v6.0.3-ia32-Setup.exe"
+      "installer": "simon-music-desktop-v6.0.4-ia32-Setup.exe"
     }
   ]
 }
